@@ -1,0 +1,39 @@
+Given an integer n. You need to recreate the pattern given below for any value of N. Let's say for N = 5, the pattern should look like as below:
+
+*********
+ *******
+  *****
+   ***
+    *
+Print the pattern in the function given to you.
+
+Code:
+class Solution {
+public:
+    void pattern8(int n) {
+        for(int i=0; i<n; i++){
+            for (int j=0; j<i; j++){
+                cout<<" ";
+            }
+           for(int j=0; j<(2*n-1)-(2*i);j++){
+                cout<<"*"; 
+            }
+        /*    for(int j=0; j<i; j++) {
+                cout << " ";
+            } */
+            cout << endl;
+        }
+
+    }
+};
+
+
+
+/*
+Space   star    Space   i
+0       9       0       0
+1       7       1       1
+2       5       2       2
+3       3       3       3
+4       1       4       4
+*/
